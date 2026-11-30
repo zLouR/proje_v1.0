@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="$this.Text" xml:space="preserve"><value>OBS - Student Information System</value></data>
+  <data name="lblDil.Text" xml:space="preserve"><value>Language:</value></data>
+
+  <data name="tabOgrenci.Text" xml:space="preserve"><value>Student Management</value></data>
+  <data name="tabDers.Text" xml:space="preserve"><value>Course Management</value></data>
+  <data name="tabDersKayit.Text" xml:space="preserve"><value>Course Enrollment</value></data>
+  <data name="tabRapor.Text" xml:space="preserve"><value>Reports / Export</value></data>
+
+  <data name="grpOgrenciBilgi.Text" xml:space="preserve"><value>Student Information</value></data>
+  <data name="lblOgrNo.Text" xml:space="preserve"><value>Student No:</value></data>
+  <data name="lblOgrAd.Text" xml:space="preserve"><value>First Name:</value></data>
+  <data name="lblOgrSoyad.Text" xml:space="preserve"><value>Last Name:</value></data>
+  <data name="lblOgrBolum.Text" xml:space="preserve"><value>Department:</value></data>
+  <data name="btnOgrEkle.Text" xml:space="preserve"><value>Add</value></data>
+  <data name="btnOgrGuncelle.Text" xml:space="preserve"><value>Update</value></data>
+  <data name="btnOgrSil.Text" xml:space="preserve"><value>Delete</value></data>
+  <data name="btnOgrTemizle.Text" xml:space="preserve"><value>Clear</value></data>
+
+  <data name="grpDersBilgi.Text" xml:space="preserve"><value>Course Information</value></data>
+  <data name="lblDersKodu.Text" xml:space="preserve"><value>Course Code:</value></data>
+  <data name="lblDersAdi.Text" xml:space="preserve"><value>Course Name:</value></data>
+  <data name="lblDersKredi.Text" xml:space="preserve"><value>Credits:</value></data>
+  <data name="btnDersEkle.Text" xml:space="preserve"><value>Add</value></data>
+  <data name="btnDersGuncelle.Text" xml:space="preserve"><value>Update</value></data>
+  <data name="btnDersSil.Text" xml:space="preserve"><value>Delete</value></data>
+  <data name="btnDersTemizle.Text" xml:space="preserve"><value>Clear</value></data>
+
+  <data name="grpKayitIslem.Text" xml:space="preserve"><value>Course Enrollment Operations</value></data>
+  <data name="lblKayitOgrenci.Text" xml:space="preserve"><value>Student:</value></data>
+  <data name="lblKayitDers.Text" xml:space="preserve"><value>Course:</value></data>
+  <data name="btnKayitEkle.Text" xml:space="preserve"><value>Enroll Course</value></data>
+  <data name="btnKayitSil.Text" xml:space="preserve"><value>Remove Selected</value></data>
+
+  <data name="grpRaporSecim.Text" xml:space="preserve"><value>Report Type Selection</value></data>
+  <data name="rbOgrenciListesi.Text" xml:space="preserve"><value>Student List Report</value></data>
+  <data name="rbOgrenciDersleri.Text" xml:space="preserve"><value>Courses of Selected Student</value></data>
+  <data name="rbDersDokumu.Text" xml:space="preserve"><value>Courses Report (By Course)</value></data>
+  <data name="lblRaporSecim.Text" xml:space="preserve"><value>Filter:</value></data>
+  <data name="btnRaporGoster.Text" xml:space="preserve"><value>Show Report</value></data>
+  <data name="btnTxtKaydet.Text" xml:space="preserve"><value>Save as TXT</value></data>
+
+  <data name="ColOgrenciNo" xml:space="preserve"><value>Student No</value></data>
+  <data name="ColAd" xml:space="preserve"><value>First Name</value></data>
+  <data name="ColSoyad" xml:space="preserve"><value>Last Name</value></data>
+  <data name="ColBolum" xml:space="preserve"><value>Department</value></data>
+  <data name="ColOgrenci" xml:space="preserve"><value>Student</value></data>
+  <data name="ColDersKodu" xml:space="preserve"><value>Course Code</value></data>
+  <data name="ColDersAdi" xml:space="preserve"><value>Course Name</value></data>
+  <data name="ColKredi" xml:space="preserve"><value>Credits</value></data>
+  <data name="ColKayitTarihi" xml:space="preserve"><value>Enrollment Date</value></data>
+  <data name="ColDersSayisi" xml:space="preserve"><value>Courses Taken</value></data>
+  <data name="ColOgrenciSayisi" xml:space="preserve"><value>Enrolled Students</value></data>
+  <data name="TumDerslerSecenek" xml:space="preserve"><value>-- All Courses --</value></data>
+  <data name="MsgBosAlan" xml:space="preserve"><value>Please fill in all fields.</value></data>
+  <data name="MsgSecimYapin" xml:space="preserve"><value>Please select a record from the list.</value></data>
+  <data name="MsgMukerrerNo" xml:space="preserve"><value>This student number is already registered.</value></data>
+  <data name="MsgMukerrerDers" xml:space="preserve"><value>This course code is already registered.</value></data>
+  <data name="MsgMukerrerKayit" xml:space="preserve"><value>The selected student is already enrolled in this course.</value></data>
+  <data name="MsgSilOnay" xml:space="preserve"><value>Are you sure you want to delete the selected record?</value></data>
+  <data name="MsgOnayBaslik" xml:space="preserve"><value>Confirm Delete</value></data>
+  <data name="MsgBilgiBaslik" xml:space="preserve"><value>Information</value></data>
+  <data name="MsgUyariBaslik" xml:space="preserve"><value>Warning</value></data>
+  <data name="MsgKaydedildi" xml:space="preserve"><value>Report file saved successfully.</value></data>
+  <data name="MsgRaporBos" xml:space="preserve"><value>Please generate a report first using 'Show Report'.</value></data>
+</root>

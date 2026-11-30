@@ -1,0 +1,13 @@
+# Visual Studio ve .NET derleme çıktıları
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+*.cache
+
+# Yerel veritabanı (uygulama ilk çalıştırıldığında otomatik oluşturulur)
+*.db
+*.db-shm
+*.db-wal

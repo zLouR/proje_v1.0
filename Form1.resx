@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+
+  <!-- Form ve Dil Seçimi -->
+  <data name="$this.Text" xml:space="preserve"><value>OBS - Öğrenci Bilgi Sistemi</value></data>
+  <data name="lblDil.Text" xml:space="preserve"><value>Dil Seçimi:</value></data>
+
+  <!-- Sekmeler (TabPages) -->
+  <data name="tabOgrenci.Text" xml:space="preserve"><value>Öğrenci Yönetimi</value></data>
+  <data name="tabDers.Text" xml:space="preserve"><value>Ders Yönetimi</value></data>
+  <data name="tabDersKayit.Text" xml:space="preserve"><value>Ders Kaydı</value></data>
+  <data name="tabRapor.Text" xml:space="preserve"><value>Raporlama / Döküm</value></data>
+
+  <!-- Sekme 1: Öğrenci Yönetimi -->
+  <data name="grpOgrenciBilgi.Text" xml:space="preserve"><value>Öğrenci Bilgileri</value></data>
+  <data name="lblOgrNo.Text" xml:space="preserve"><value>Öğrenci No:</value></data>
+  <data name="lblOgrAd.Text" xml:space="preserve"><value>Ad:</value></data>
+  <data name="lblOgrSoyad.Text" xml:space="preserve"><value>Soyad:</value></data>
+  <data name="lblOgrBolum.Text" xml:space="preserve"><value>Bölüm:</value></data>
+  <data name="btnOgrEkle.Text" xml:space="preserve"><value>Ekle</value></data>
+  <data name="btnOgrGuncelle.Text" xml:space="preserve"><value>Güncelle</value></data>
+  <data name="btnOgrSil.Text" xml:space="preserve"><value>Sil</value></data>
+  <data name="btnOgrTemizle.Text" xml:space="preserve"><value>Temizle</value></data>
+
+  <!-- Sekme 2: Ders Yönetimi -->
+  <data name="grpDersBilgi.Text" xml:space="preserve"><value>Ders Bilgileri</value></data>
+  <data name="lblDersKodu.Text" xml:space="preserve"><value>Ders Kodu:</value></data>
+  <data name="lblDersAdi.Text" xml:space="preserve"><value>Ders Adı:</value></data>
+  <data name="lblDersKredi.Text" xml:space="preserve"><value>Kredi:</value></data>
+  <data name="btnDersEkle.Text" xml:space="preserve"><value>Ekle</value></data>
+  <data name="btnDersGuncelle.Text" xml:space="preserve"><value>Güncelle</value></data>
+  <data name="btnDersSil.Text" xml:space="preserve"><value>Sil</value></data>
+  <data name="btnDersTemizle.Text" xml:space="preserve"><value>Temizle</value></data>
+
+  <!-- Sekme 3: Ders Kaydı -->
+  <data name="grpKayitIslem.Text" xml:space="preserve"><value>Ders Kayıt İşlemleri</value></data>
+  <data name="lblKayitOgrenci.Text" xml:space="preserve"><value>Öğrenci:</value></data>
+  <data name="lblKayitDers.Text" xml:space="preserve"><value>Ders:</value></data>
+  <data name="btnKayitEkle.Text" xml:space="preserve"><value>Derse Kaydet</value></data>
+  <data name="btnKayitSil.Text" xml:space="preserve"><value>Seçili Kaydı Sil</value></data>
+
+  <!-- Sekme 4: Raporlama / Döküm -->
+  <data name="grpRaporSecim.Text" xml:space="preserve"><value>Döküm Türü Seçimi</value></data>
+  <data name="rbOgrenciListesi.Text" xml:space="preserve"><value>Öğrenci Listesi Dökümü</value></data>
+  <data name="rbOgrenciDersleri.Text" xml:space="preserve"><value>Seçilen Öğrencinin Aldığı Dersler</value></data>
+  <data name="rbDersDokumu.Text" xml:space="preserve"><value>Derslerin Dökümü (Ders Bazlı)</value></data>
+  <data name="lblRaporSecim.Text" xml:space="preserve"><value>Filtre Seçimi:</value></data>
+  <data name="btnRaporGoster.Text" xml:space="preserve"><value>Dökümü Göster</value></data>
+  <data name="btnTxtKaydet.Text" xml:space="preserve"><value>TXT Olarak Kaydet</value></data>
+
+  <!-- Sütun Başlıkları ve Mesajlar -->
+  <data name="ColOgrenciNo" xml:space="preserve"><value>Öğrenci No</value></data>
+  <data name="ColAd" xml:space="preserve"><value>Ad</value></data>
+  <data name="ColSoyad" xml:space="preserve"><value>Soyad</value></data>
+  <data name="ColBolum" xml:space="preserve"><value>Bölüm</value></data>
+  <data name="ColOgrenci" xml:space="preserve"><value>Öğrenci</value></data>
+  <data name="ColDersKodu" xml:space="preserve"><value>Ders Kodu</value></data>
+  <data name="ColDersAdi" xml:space="preserve"><value>Ders Adı</value></data>
+  <data name="ColKredi" xml:space="preserve"><value>Kredi</value></data>
+  <data name="ColKayitTarihi" xml:space="preserve"><value>Kayıt Tarihi</value></data>
+  <data name="ColDersSayisi" xml:space="preserve"><value>Aldığı Ders</value></data>
+  <data name="ColOgrenciSayisi" xml:space="preserve"><value>Kayıtlı Öğrenci</value></data>
+  <data name="TumDerslerSecenek" xml:space="preserve"><value>-- Tüm Dersler --</value></data>
+  <data name="MsgBosAlan" xml:space="preserve"><value>Lütfen tüm alanları doldurunuz.</value></data>
+  <data name="MsgSecimYapin" xml:space="preserve"><value>Lütfen listeden bir kayıt seçiniz.</value></data>
+  <data name="MsgMukerrerNo" xml:space="preserve"><value>Bu öğrenci numarası zaten kayıtlı.</value></data>
+  <data name="MsgMukerrerDers" xml:space="preserve"><value>Bu ders kodu zaten kayıtlı.</value></data>
+  <data name="MsgMukerrerKayit" xml:space="preserve"><value>Seçilen öğrenci bu derse zaten kayıtlı.</value></data>
+  <data name="MsgSilOnay" xml:space="preserve"><value>Seçili kaydı silmek istediğinize emin misiniz?</value></data>
+  <data name="MsgOnayBaslik" xml:space="preserve"><value>Silme Onayı</value></data>
+  <data name="MsgBilgiBaslik" xml:space="preserve"><value>Bilgi</value></data>
+  <data name="MsgUyariBaslik" xml:space="preserve"><value>Uyarı</value></data>
+  <data name="MsgKaydedildi" xml:space="preserve"><value>Döküm dosyası başarıyla kaydedildi.</value></data>
+  <data name="MsgRaporBos" xml:space="preserve"><value>Önce 'Dökümü Göster' ile bir döküm oluşturunuz.</value></data>
+</root>
